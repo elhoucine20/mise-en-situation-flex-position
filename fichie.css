@@ -1,0 +1,120 @@
+.nav-disk{
+    display: none;
+}
+
+.nav-phone{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a2a6a3;
+}
+.foot{
+    width: 70px;
+}
+nav>div{
+    display: flex;
+}
+body{
+    margin: 0px;
+    margin-bottom: 50px;
+}
+.tiitlt{
+font-size: small;
+margin-bottom: 0px;
+margin-top: 40px;
+}
+
+.pgrond{
+    font-size: 40px;
+    margin-top: 0px;
+
+}
+
+.btn1{
+    background-color: #eb700c;
+    padding: 6px 40px;
+    display: block;
+        margin: 10px;
+
+    
+}
+
+.btn2{
+    background-color: #9a9796;
+    padding: 6px 40px;
+    display: block;
+    margin: 10px;
+
+    
+}
+.aligncen{
+
+display: block;
+}
+.foote{
+    position: absolute;
+    bottom:-96px ;
+}
+.aside{
+    display: flex;
+}
+.images{
+display: none;
+}
+
+@media (min-width:600px){
+.nav-disk{
+    display: flex;
+    justify-content: space-between;
+        align-items: center;
+        background-color: rgb(117, 117, 117);
+        margin: 0px;
+
+}
+.items{
+    display: flex;
+gap: 10px;}
+
+nav>ul>button{
+    background-color: green;
+}
+
+.nav-phone{
+    display: none;
+   
+}
+nav>ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+
+
+.images{
+display: flex;
+}
+
+.start{
+    width: 50%;
+    height: auto;
+}
+.aside{
+    width: 50%;
+position: relative;
+top:60px ;
+left:100px ;
+}
+main{
+    display: flex;
+}
+.sub{
+    width: 500px;
+    height: 400px;
+    position: relative;
+}
+.foote{
+    position: absolute;
+}
+}
+
